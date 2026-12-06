@@ -57,24 +57,6 @@ Climate change
 Soil carbon
 </button>
 
-::: {.content-hidden when-format="html"}
-
-<div id="card-grid" class="card-grid">
-
- <div class="card" data-categories="ppi psi community">
-  <a href="Scicom/Bilas2020.qmd">
-    <img src="Scicom/bilas2020.png" alt="Plants have a social life too">
-    <div class="card-content">
-      <h3>Plants have a social life too</h3>
-      <p>June 28, 2026</p>
-    </div>
-  </a>
- </div>
-
-</div>
-
-:::
-
 <!-- Add more cards here, one per article, following the same structure -->
 
 </div>
