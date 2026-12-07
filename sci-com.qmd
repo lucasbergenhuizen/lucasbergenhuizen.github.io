@@ -102,6 +102,20 @@ Talks
 
 </div>
 
+<div id="card-grid" class="card-grid">
+
+
+ <div class="card" data-categories="conference">
+  <a href="Scicom/NCSE.qmd">
+    <img src="Scicom/NCSE.png" alt="NCSE">
+    <div class="card-content">
+      <h3>National Center for Soil Ecology 4th Symposium</h3>
+      <p>December 07, 2026</p>
+    </div>
+  </a>
+ </div>
+
+
 <!-- Add more cards here, one per article, following the same structure -->
 
 </div>

@@ -1,0 +1,74 @@
+---
+title: "Impact of protein crops cultivation on soil functions and carbon cycling "
+sidebar: false
+toc: false
+author: Lucas Bergenhuizen
+date: 2026-12-07
+date-modified: 2026-12-07
+image: NCSE.png
+categories:
+  - Conferences
+include-in-header:
+  text: |
+    <style>
+    html, body {
+      overflow-x: hidden;
+    }
+    #quarto-content {
+      overflow-x: hidden;
+    }
+    #title-block-header {
+      position: relative;
+      isolation: isolate;
+      color: white;
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+    #title-block-header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      right: 50%;
+      margin-left: -50vw;
+      margin-right: -50vw;
+      width: 100vw;
+      background-image: url('/Scicom/NCSE.png');
+      background-size: cover;
+      background-position: center;
+      box-shadow: inset 0 0 0 1000px rgba(0,38,66,0.75);
+      z-index: -1;
+    }
+    #title-block-header h1,
+    #title-block-header .subtitle,
+    #title-block-header .quarto-category,
+    #title-block-header p {
+      color: white !important;
+    }
+    #title-block-header .subtitle a {
+      color: white !important;
+      text-decoration: underline;
+    }
+    </style>
+
+---
+<br><br>
+
+Abstract
+
+Protein crops such as legumes and pseudocereals hold great potential in the dual challenge of achieving food security while reducing environmental impacts. Root exudates and residues of protein crops are often considered to be of “higher quality,” referring to higher N availability (lower C:N) and greater proportion of labile compounds released into the soil. Such plant-derived inputs can alleviate microbial stoichiometric constraints and subsequently promote soil organic matter (SOM) formation, which underpins many ecosystem functions. However, nutrient-rich inputs can also stimulate microbial activity to the point that microbes start decomposing SOM (priming). In agricultural systems, these opposing mechanisms depend strongly on management, soil, and crop type. Hence, residues and/or exudates could either reinforce or counteract either pathway. To explore these interaction effects, a soil sampling campaign combined with farmer interviews will compare carbon-mediated soil functions in fields with and without protein crops. Indexes will be computed to classify the different farms in terms of management intensity and soil functionality and the different scenarios compared using mixed linear models. Another objective is to understand how the quality and quantity of their exudates and residues can contribute to the stabilization of SOM. To do so, exudates and residues will be collected and chemically characterized. Greenhouse experiments using isotopic labeling will be performed to determine the effect of exudate-C and residue-C on the (de-)stabilization of soil carbon. Altogether, this research will generate context-specific evidence from local farms and improve our mechanistic understanding of how protein crop cultivation affects SOM stabilization. 
+
+![](Scicom/posterNCSE.pdf)
+
+## Comment section 
+
+```{=html}
+<script src="https://utteranc.es/client.js"
+        repo="lucasbergenhuizen/lucasbergenhuizen.github.io"
+        issue-term="pathname"
+        theme="github-light"
+        crossorigin="anonymous"
+        async>
+</script>
+```
