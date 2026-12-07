@@ -444,7 +444,18 @@ details > summary { color: $body-secondary; }
   }
 }
 
-// Mobile
+/* PDF embed (desktop default) */
+.pdf-embed {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  border: none;
+}
+.pdf-mobile-link {
+  display: none;
+}
+
+/* Mobile */
 @media screen and (max-width: 991.98px) {
   .about-entity .about-links {
     flex-direction: row !important;
@@ -476,4 +487,12 @@ details > summary { color: $body-secondary; }
   }
 
   .navbar .quarto-navbar-tools { text-align: left; }
+
+  /* PDF: hide the embed, show a tappable link */
+  .pdf-embed { display: none; }
+  .pdf-mobile-link {
+    display: block;
+    text-align: center;
+    margin: 1rem 0;
+  }
 }
